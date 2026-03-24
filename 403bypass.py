@@ -3,13 +3,11 @@ import urllib3
 
 urllib3.disable_warnings()
 
-TARGET = "https://are1alabas002vm.are.hos:8045"
+TARGET = "URL"
 BLOCKED_PATH = "/host-manager/html"  # Change to whatever returns 403
 
 # ============================================
-
 # 1. HEADER BYPASS TESTS
-
 # ============================================
 
 bypass_headers = [
@@ -34,9 +32,7 @@ bypass_headers = [
 ]
 
 # ============================================
-
 # 2. PATH MANIPULATION TESTS
-
 # ============================================
 
 path_bypasses = [
@@ -65,9 +61,7 @@ f"{BLOCKED_PATH}..;",
 ]
 
 # ============================================
-
 # 3. HTTP METHOD TESTS
-
 # ============================================
 
 methods = ["GET", "POST", "PUT", "HEAD", "OPTIONS",
